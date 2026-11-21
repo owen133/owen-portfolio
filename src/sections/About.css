@@ -1,0 +1,132 @@
+
+.section-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 100px 40px;
+}
+
+.section-heading {
+  margin-bottom: 55px;
+}
+
+.section-label {
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.section-heading h2 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 42px;
+  margin-top: 12px;
+  letter-spacing: -2px;
+}
+
+.section-heading h2 span {
+  color: var(--accent);
+}
+
+.about-content {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.about-visual {
+  min-height: 350px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background:
+    radial-gradient(circle at 50% 40%, #8b5cf630, transparent 65%),
+    var(--bg-secondary);
+  display: grid;
+  place-items: center;
+}
+
+.about-card {
+  width: 75%;
+  padding: 40px 25px;
+  text-align: center;
+  border: 1px solid #a78bfa35;
+  background: #141420;
+  border-radius: 15px;
+  box-shadow: 0 20px 60px #00000050;
+}
+
+.about-code {
+  display: block;
+  color: var(--accent);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 70px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.about-card h3 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 22px;
+}
+
+.about-card p {
+  color: var(--text-secondary);
+  font-size: 13px;
+  margin-top: 10px;
+  line-height: 1.7;
+}
+
+.about-text h3 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 27px;
+  line-height: 1.4;
+  margin-bottom: 22px;
+}
+
+.about-text h3 span {
+  color: var(--accent);
+}
+
+.about-text p {
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 17px;
+}
+
+.about-link {
+  display: inline-block;
+  margin-top: 15px;
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.about-link span {
+  margin-left: 8px;
+}
+
+@media (max-width: 800px) {
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .about-visual {
+    min-height: 280px;
+  }
+}
+
+@media (max-width: 600px) {
+  .section-container {
+    padding: 75px 22px;
+  }
+
+  .section-heading h2 {
+    font-size: 34px;
+  }
+
+  .about-text h3 {
+    font-size: 23px;
+  }
+}

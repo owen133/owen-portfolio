@@ -1,0 +1,26 @@
+
+import './Navbar.css';
+
+function Navbar() {
+  return (
+    <nav className="navbar">
+      <a href="#home" className="nav-logo">
+        OWEN<span>.</span>
+      </a>
+
+      <div className="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <a href="#contact" className="nav-cta">
+        Let's Talk <span>↗</span>
+      </a>
+    </nav>
+  );
+}
+
+export default Navbar;
