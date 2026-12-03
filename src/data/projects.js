@@ -18,6 +18,26 @@ const projects = [
     githubUrl: '',
     featured: true,
   },
+  {
+    id: 2,
+    title: 'NOVA Store',
+    category: 'Full-Stack E-Commerce Platform',
+    description:
+      'A full-stack e-commerce platform featuring customer authentication, product and inventory management, shopping cart, checkout, M-Pesa payments, order tracking, reviews, coupons and an advanced admin dashboard with sales analytics.',
+    technologies: [
+      'React',
+      'JavaScript',
+      'Node.js',
+      'Express',
+      'PostgreSQL',
+      'Prisma',
+      'M-Pesa Daraja API',
+    ],
+    image: '/images/nova-store.jpg',
+    liveUrl: 'https://nova-store-sigma-ashen.vercel.app/',
+    githubUrl: 'https://github.com/owen133/nova-store',
+    featured: true,
+  },
 ];
 
 export default projects;
