@@ -2,9 +2,19 @@
   {
     id: 1,
     title: 'Velora Resort',
-    category: 'Full-Stack Web Application',
+    category: 'Hospitality & Booking',
     description:
-      'A modern resort booking and management platform featuring room reservations, booking validation, M-Pesa STK Push payments and a secure administration dashboard.',
+      'A resort booking platform designed to simplify reservations and management. Guests can explore accommodation and make bookings, while administrators manage reservations and M-Pesa payments.',
+    problem:
+      'Manual reservation processes can make it difficult to manage bookings and payments efficiently.',
+    solution:
+      'A centralized booking experience with reservation validation, M-Pesa STK Push and an administration dashboard.',
+    highlights: [
+      'Online room reservations',
+      'Booking validation',
+      'M-Pesa STK Push',
+      'Administration dashboard',
+    ],
     technologies: ['React', 'JavaScript', 'PHP', 'MySQL', 'Daraja API'],
     image: '/images/velora-resort.jpg',
     liveUrl: 'https://veloraresort.kesug.com/',
@@ -14,9 +24,21 @@
   {
     id: 2,
     title: 'NOVA Store',
-    category: 'Full-Stack E-Commerce Platform',
+    category: 'E-Commerce & Online Retail',
     description:
-      'A full-stack e-commerce platform featuring customer authentication, product and inventory management, shopping cart, checkout, M-Pesa payments, order tracking, reviews, coupons and an advanced admin dashboard with sales analytics.',
+      'A full-stack online shopping platform that brings product discovery, shopping, payments and order management into one experience.',
+    problem:
+      'Online retailers need a reliable way to manage products, customers, inventory, orders and payments.',
+    solution:
+      'An integrated e-commerce system with customer accounts, inventory management, checkout, M-Pesa payments and sales analytics.',
+    highlights: [
+      'Customer authentication',
+      'Product and inventory management',
+      'Shopping cart and checkout',
+      'M-Pesa payments',
+      'Order tracking and reviews',
+      'Sales analytics dashboard',
+    ],
     technologies: [
       'React',
       'JavaScript',
@@ -34,9 +56,21 @@
   {
     id: 3,
     title: 'DukaFlow',
-    category: 'SaaS Business Management Platform',
+    category: 'Business Management SaaS',
     description:
-      'A multi-business management platform for sales, inventory, customers, suppliers, expenses, reporting, team access, subscription plans and M-Pesa payments.',
+      'A multi-business management platform designed to help retailers organize daily operations, monitor performance and manage their teams from one place.',
+    problem:
+      'Managing sales, stock, expenses, suppliers and business performance across separate tools makes daily operations harder.',
+    solution:
+      'A centralized business management platform with inventory tracking, sales reporting, team permissions and subscription management.',
+    highlights: [
+      'Sales and inventory management',
+      'Customer and supplier records',
+      'Expense tracking and reports',
+      'Team roles and permissions',
+      'Subscription plans',
+      'M-Pesa payment integration',
+    ],
     technologies: [
       'React',
       'JavaScript',

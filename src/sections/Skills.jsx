@@ -5,22 +5,45 @@ const skillGroups = [
     number: '01',
     icon: '</>',
     title: 'Frontend Development',
-    description: 'Creating responsive, accessible and interactive interfaces that feel intuitive to use.',
-    skills: ['HTML5', 'CSS3', 'JavaScript', 'React', 'Responsive Design'],
+    description:
+      'My primary focus: building responsive, accessible and interactive websites and applications with clean user interfaces.',
+    skills: [
+      'HTML5',
+      'CSS3',
+      'JavaScript',
+      'React',
+      'Responsive Design',
+    ],
   },
   {
     number: '02',
     icon: '{ }',
-    title: 'Backend & Databases',
-    description: 'Building application logic, APIs and reliable data-driven application features.',
-    skills: ['Node.js', 'Express', 'PHP', 'PostgreSQL', 'MySQL', 'MongoDB'],
+    title: 'Backend Development',
+    description:
+      'Creating application logic, REST APIs, authentication flows and server-side functionality for complete web applications.',
+    skills: [
+      'Node.js',
+      'Express',
+      'PHP',
+      'REST APIs',
+    ],
   },
   {
     number: '03',
     icon: '⌘',
-    title: 'Tools & Workflow',
-    description: 'Using modern development tools to collaborate, test and deliver working products.',
-    skills: ['Git', 'GitHub', 'VS Code', 'Vite', 'REST APIs', 'Prisma'],
+    title: 'Databases & Tools',
+    description:
+      'Working with databases and modern development tools to build, manage and maintain functional digital products.',
+    skills: [
+      'PostgreSQL',
+      'MySQL',
+      'MongoDB',
+      'Prisma',
+      'Git',
+      'GitHub',
+      'Vite',
+      'VS Code',
+    ],
   },
 ];
 
@@ -31,8 +54,8 @@ function Skills() {
         <span className="section-label">MY TOOLKIT</span>
         <h2>Skills & <span>technologies.</span></h2>
         <p className="skills-intro">
-          The technologies and tools I use to turn ideas into
-          functional, maintainable digital products.
+          My core development skills and the technologies I use
+          to transform ideas into functional web applications.
         </p>
       </div>
 
@@ -54,6 +77,11 @@ function Skills() {
             </div>
           </article>
         ))}
+      </div>
+
+      <div className="skills-bottom-note">
+        <span className="status-dot" />
+        Always learning. Always building.
       </div>
     </section>
   );

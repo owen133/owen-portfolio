@@ -6,38 +6,38 @@ function Hero() {
       <div className="hero-content">
         <div className="hero-badge">
           <span className="status-dot" />
-          Open to opportunities and collaborations
+          Available for freelance projects
         </div>
 
         <p className="hero-intro">HELLO, I'M OWEN KIPTOOKOECH</p>
 
         <h1>
-          I build digital
+          I build websites
           <br />
-          products that
+          and web apps that
           <br />
-          <span>solve real problems.</span>
+          <span>grow businesses.</span>
         </h1>
 
         <p className="hero-description">
-          I'm a software engineering student and developer focused on
-          building thoughtful, responsive web applications. I turn
-          ideas into useful digital experiences through clean interfaces
-          and practical engineering.
+          I help businesses turn ideas into professional digital products —
+          from responsive business websites and online stores to custom web
+          applications. I focus on clean design, practical functionality
+          and reliable user experiences.
         </p>
 
         <div className="hero-actions">
-          <a href="#projects" className="primary-btn">
-            Explore my work <span aria-hidden="true">↗</span>
+          <a href="#contact" className="primary-btn">
+            Start a project <span aria-hidden="true">↗</span>
           </a>
 
-          <a href="#contact" className="secondary-btn">
-            Get in touch
+          <a href="#projects" className="secondary-btn">
+            View my work
           </a>
         </div>
 
         <div className="hero-stack">
-          <span className="hero-stack-label">CURRENTLY BUILDING WITH</span>
+          <span className="hero-stack-label">TECHNOLOGIES I WORK WITH</span>
           <div className="hero-socials">
             <span>React</span>
             <i />
@@ -108,19 +108,25 @@ function Hero() {
           </div>
 
           <div className="code-window-footer">
-            <span><i /> All systems learning</span>
+            <span><i /> Building useful solutions</span>
             <span>UTF-8</span>
           </div>
         </div>
 
         <div className="floating-card floating-card-top">
           <span className="floating-card-icon">✳</span>
-          <span><strong>Built with purpose</strong><small>Thoughtful solutions</small></span>
+          <span>
+            <strong>Built with purpose</strong>
+            <small>Solutions that matter</small>
+          </span>
         </div>
 
         <div className="floating-card floating-card-bottom">
           <span className="floating-card-icon">&lt;/&gt;</span>
-          <span><strong>Full-stack mindset</strong><small>From interface to database</small></span>
+          <span>
+            <strong>Full-stack mindset</strong>
+            <small>From interface to database</small>
+          </span>
         </div>
       </div>
 

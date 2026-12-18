@@ -8,8 +8,8 @@ function Projects() {
         <span className="section-label">SELECTED WORK / 2026</span>
         <h2>Things I've <span>built.</span></h2>
         <p className="projects-intro">
-          A selection of real projects where I've explored ideas,
-          solved practical problems and turned concepts into working products.
+          Real-world web applications built to solve practical problems.
+          Explore how I turn business ideas into functional digital products.
         </p>
       </div>
 
@@ -57,7 +57,29 @@ function Projects() {
             <div className="project-info">
               <span className="project-category">{project.category}</span>
               <h3>{project.title}</h3>
-              <p>{project.description}</p>
+
+              <p className="project-description">
+                {project.description}
+              </p>
+
+              <div className="project-challenge">
+                <span className="project-detail-label">THE CHALLENGE</span>
+                <p>{project.problem}</p>
+              </div>
+
+              <div className="project-solution">
+                <span className="project-detail-label">THE SOLUTION</span>
+                <p>{project.solution}</p>
+              </div>
+
+              <div className="project-highlights">
+                <span className="project-detail-label">KEY FEATURES</span>
+                <ul>
+                  {project.highlights.map((highlight) => (
+                    <li key={highlight}>{highlight}</li>
+                  ))}
+                </ul>
+              </div>
 
               <div className="project-technologies">
                 {project.technologies.map((technology) => (
