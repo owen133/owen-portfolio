@@ -5,13 +5,7 @@
     category: 'Full-Stack Web Application',
     description:
       'A modern resort booking and management platform featuring room reservations, booking validation, M-Pesa STK Push payments and a secure administration dashboard.',
-    technologies: [
-      'React',
-      'JavaScript',
-      'PHP',
-      'MySQL',
-      'Daraja API',
-    ],
+    technologies: ['React', 'JavaScript', 'PHP', 'MySQL', 'Daraja API'],
     image: '/images/velora-resort.jpg',
     liveUrl: 'https://veloraresort.kesug.com/',
     githubUrl: '',
@@ -42,7 +36,7 @@
     title: 'DukaFlow',
     category: 'SaaS Business Management Platform',
     description:
-      'A multi-business management platform for small businesses. It brings together sales, inventory, products, customers, suppliers, purchase orders, expenses and business reports. It also includes role-based team access, subscription plans with usage limits, M-Pesa Daraja payment integration and a Platform Admin console.',
+      'A multi-business management platform for sales, inventory, customers, suppliers, expenses, reporting, team access, subscription plans and M-Pesa payments.',
     technologies: [
       'React',
       'JavaScript',
@@ -56,6 +50,7 @@
     image: null,
     liveUrl: 'https://dukaflow-weld.vercel.app/',
     githubUrl: 'https://github.com/owen133/dukaflow',
+    caseStudyUrl: '/projects/dukaflow',
     featured: true,
   },
 ];

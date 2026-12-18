@@ -26,30 +26,9 @@ function Projects() {
                   }}
                 />
               ) : (
-                <div
-                  style={{
-                    width: '100%',
-                    height: '100%',
-                    minHeight: '220px',
-                    boxSizing: 'border-box',
-                    display: 'flex',
-                    flexDirection: 'column',
-                    alignItems: 'center',
-                    justifyContent: 'center',
-                    gap: '10px',
-                    padding: '24px',
-                    textAlign: 'center',
-                    color: '#ffffff',
-                    background:
-                      'linear-gradient(135deg, #101827, #1e3a5f)',
-                  }}
-                >
-                  <span style={{ fontSize: '32px', fontWeight: '800' }}>
-                    DukaFlow
-                  </span>
-                  <span style={{ fontSize: '12px', letterSpacing: '2px' }}>
-                    BUSINESS MANAGEMENT PLATFORM
-                  </span>
+                <div className="project-placeholder">
+                  <strong>DukaFlow</strong>
+                  <span>BUSINESS MANAGEMENT PLATFORM</span>
                 </div>
               )}
 
@@ -63,12 +42,8 @@ function Projects() {
             </div>
 
             <div className="project-info">
-              <span className="project-category">
-                {project.category}
-              </span>
-
+              <span className="project-category">{project.category}</span>
               <h3>{project.title}</h3>
-
               <p>{project.description}</p>
 
               <div className="project-technologies">
@@ -95,6 +70,12 @@ function Projects() {
                     className="project-github-link"
                   >
                     Source Code <span>↗</span>
+                  </a>
+                )}
+
+                {project.caseStudyUrl && (
+                  <a href={project.caseStudyUrl} className="project-case-link">
+                    Case Study <span>→</span>
                   </a>
                 )}
               </div>

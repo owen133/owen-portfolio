@@ -1,5 +1,4 @@
-
-import Navbar from './components/Navbar';
+﻿import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 
 import Hero from './sections/Hero';
@@ -7,14 +6,21 @@ import About from './sections/About';
 import Skills from './sections/Skills';
 import Projects from './sections/Projects';
 import Contact from './sections/Contact';
+import DukaFlowCaseStudy from './pages/DukaFlowCaseStudy';
 
 import './App.css';
 
 function App() {
+  const isDukaFlowCaseStudy =
+    window.location.pathname.replace(/\/+$/, '') === '/projects/dukaflow';
+
+  if (isDukaFlowCaseStudy) {
+    return <DukaFlowCaseStudy />;
+  }
+
   return (
     <>
       <Navbar />
-
       <main>
         <Hero />
         <About />
@@ -22,7 +28,6 @@ function App() {
         <Projects />
         <Contact />
       </main>
-
       <Footer />
     </>
   );
