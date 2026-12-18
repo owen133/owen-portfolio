@@ -1,5 +1,4 @@
-
-import projects from '../data/projects';
+﻿import projects from '../data/projects';
 import './Projects.css';
 
 function Projects() {
@@ -18,13 +17,41 @@ function Projects() {
         {projects.map((project) => (
           <article className="project-card" key={project.id}>
             <div className="project-image">
-              <img
-                src={project.image}
-                alt={`${project.title} project preview`}
-                onError={(event) => {
-                  event.currentTarget.style.display = 'none';
-                }}
-              />
+              {project.image ? (
+                <img
+                  src={project.image}
+                  alt={`${project.title} project preview`}
+                  onError={(event) => {
+                    event.currentTarget.style.display = 'none';
+                  }}
+                />
+              ) : (
+                <div
+                  style={{
+                    width: '100%',
+                    height: '100%',
+                    minHeight: '220px',
+                    boxSizing: 'border-box',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    gap: '10px',
+                    padding: '24px',
+                    textAlign: 'center',
+                    color: '#ffffff',
+                    background:
+                      'linear-gradient(135deg, #101827, #1e3a5f)',
+                  }}
+                >
+                  <span style={{ fontSize: '32px', fontWeight: '800' }}>
+                    DukaFlow
+                  </span>
+                  <span style={{ fontSize: '12px', letterSpacing: '2px' }}>
+                    BUSINESS MANAGEMENT PLATFORM
+                  </span>
+                </div>
+              )}
 
               <span className="project-number">
                 {String(project.id).padStart(2, '0')}
