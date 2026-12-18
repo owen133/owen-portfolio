@@ -5,17 +5,20 @@ function Projects() {
   return (
     <section className="projects section-container" id="projects">
       <div className="section-heading">
-        <span className="section-label">MY RECENT WORK</span>
-        <h2>Featured <span>Projects</span></h2>
+        <span className="section-label">SELECTED WORK / 2026</span>
+        <h2>Things I've <span>built.</span></h2>
         <p className="projects-intro">
-          A selection of projects I've built, exploring ideas
-          and turning them into functional digital experiences.
+          A selection of real projects where I've explored ideas,
+          solved practical problems and turned concepts into working products.
         </p>
       </div>
 
       <div className="projects-grid">
         {projects.map((project) => (
-          <article className="project-card" key={project.id}>
+          <article
+            className={`project-card${project.title === 'DukaFlow' ? ' project-card-dukaflow' : ''}`}
+            key={project.id}
+          >
             <div className="project-image">
               {project.image ? (
                 <img
@@ -27,8 +30,18 @@ function Projects() {
                 />
               ) : (
                 <div className="project-placeholder">
-                  <strong>DukaFlow</strong>
-                  <span>BUSINESS MANAGEMENT PLATFORM</span>
+                  <div className="placeholder-orbit placeholder-orbit-one" />
+                  <div className="placeholder-orbit placeholder-orbit-two" />
+                  <div className="placeholder-content">
+                    <span className="placeholder-label">BUSINESS OPERATIONS / SAAS</span>
+                    <strong>Duka<span>Flow</span></strong>
+                    <small>One platform. Better business decisions.</small>
+                    <div className="placeholder-modules">
+                      <span>SALES</span>
+                      <span>INVENTORY</span>
+                      <span>REPORTS</span>
+                    </div>
+                  </div>
                 </div>
               )}
 
@@ -37,7 +50,7 @@ function Projects() {
               </span>
 
               {project.featured && (
-                <span className="featured-label">FEATURED</span>
+                <span className="featured-label">SELECTED PROJECT</span>
               )}
             </div>
 
@@ -59,7 +72,7 @@ function Projects() {
                   rel="noopener noreferrer"
                   className="project-live-link"
                 >
-                  Live Project <span>↗</span>
+                  Live project <span aria-hidden="true">↗</span>
                 </a>
 
                 {project.githubUrl && (
@@ -69,13 +82,13 @@ function Projects() {
                     rel="noopener noreferrer"
                     className="project-github-link"
                   >
-                    Source Code <span>↗</span>
+                    Source code <span aria-hidden="true">↗</span>
                   </a>
                 )}
 
                 {project.caseStudyUrl && (
                   <a href={project.caseStudyUrl} className="project-case-link">
-                    Case Study <span>→</span>
+                    Read case study <span aria-hidden="true">→</span>
                   </a>
                 )}
               </div>

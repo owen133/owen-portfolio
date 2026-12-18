@@ -1,5 +1,4 @@
-
-import './Contact.css';
+﻿import './Contact.css';
 
 function Contact() {
   return (
@@ -21,7 +20,7 @@ function Contact() {
           href="mailto:owenkiptookoech@gmail.com"
           className="contact-button"
         >
-          Get In Touch <span>↗</span>
+          Get in touch <span aria-hidden="true">&rarr;</span>
         </a>
 
         <span className="contact-note">

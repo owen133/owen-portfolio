@@ -1,13 +1,16 @@
-
-import './Footer.css';
+﻿import './Footer.css';
 
 function Footer() {
   return (
     <footer className="footer">
       <div className="footer-content">
-        <a href="#home" className="footer-logo">
+        <a href="#home" className="footer-logo" aria-label="Back to top">
           OWEN<span>.</span>
         </a>
+
+        <p className="footer-tagline">
+          Designed and built with care.
+        </p>
 
         <div className="footer-socials">
           <a
@@ -15,7 +18,7 @@ function Footer() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            GitHub ↗
+            GitHub <span aria-hidden="true">&nearr;</span>
           </a>
 
           <a
@@ -23,14 +26,12 @@ function Footer() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            LinkedIn ↗
+            LinkedIn <span aria-hidden="true">&nearr;</span>
           </a>
         </div>
 
-        <p>Designed and built with care.</p>
-
         <span className="footer-copyright">
-          © {new Date().getFullYear()} Owen. All rights reserved.
+          &#169; {new Date().getFullYear()} Owen. All rights reserved.
         </span>
       </div>
     </footer>

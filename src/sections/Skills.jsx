@@ -1,21 +1,26 @@
-
-import './Skills.css';
+﻿import './Skills.css';
 
 const skillGroups = [
   {
+    number: '01',
+    icon: '</>',
     title: 'Frontend Development',
-    description: 'Building responsive and interactive user interfaces.',
+    description: 'Creating responsive, accessible and interactive interfaces that feel intuitive to use.',
     skills: ['HTML5', 'CSS3', 'JavaScript', 'React', 'Responsive Design'],
   },
   {
+    number: '02',
+    icon: '{ }',
     title: 'Backend & Databases',
-    description: 'Understanding application logic and data management.',
-    skills: ['PHP', 'Node.js', 'MySQL', 'MongoDB', 'PostgreSQL'],
+    description: 'Building application logic, APIs and reliable data-driven application features.',
+    skills: ['Node.js', 'Express', 'PHP', 'PostgreSQL', 'MySQL', 'MongoDB'],
   },
   {
+    number: '03',
+    icon: '⌘',
     title: 'Tools & Workflow',
-    description: 'Tools I use to build, manage and deploy projects.',
-    skills: ['Git', 'GitHub', 'VS Code', 'Vite', 'REST APIs'],
+    description: 'Using modern development tools to collaborate, test and deliver working products.',
+    skills: ['Git', 'GitHub', 'VS Code', 'Vite', 'REST APIs', 'Prisma'],
   },
 ];
 
@@ -23,17 +28,23 @@ function Skills() {
   return (
     <section className="skills section-container" id="skills">
       <div className="section-heading">
-        <span className="section-label">WHAT I WORK WITH</span>
-        <h2>Technical <span>Skills</span></h2>
+        <span className="section-label">MY TOOLKIT</span>
+        <h2>Skills & <span>technologies.</span></h2>
+        <p className="skills-intro">
+          The technologies and tools I use to turn ideas into
+          functional, maintainable digital products.
+        </p>
       </div>
 
       <div className="skills-grid">
         {skillGroups.map((group) => (
           <article className="skill-card" key={group.title}>
-            <div className="skill-icon">&lt;/&gt;</div>
+            <div className="skill-card-top">
+              <span className="skill-icon">{group.icon}</span>
+              <span className="skill-number">{group.number}</span>
+            </div>
 
             <h3>{group.title}</h3>
-
             <p>{group.description}</p>
 
             <div className="skill-tags">

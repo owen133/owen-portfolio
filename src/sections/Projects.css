@@ -1,200 +1,331 @@
-
-.projects {
+﻿.projects {
   border-top: 1px solid var(--border);
 }
 
 .projects-intro {
+  max-width: 570px;
+  margin-top: 16px;
   color: var(--text-secondary);
-  max-width: 550px;
-  font-size: 14px;
-  line-height: 1.8;
-  margin-top: 15px;
+  font-size: 13px;
+  line-height: 1.85;
 }
 
 .projects-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 28px;
+  gap: 23px;
+  align-items: stretch;
 }
 
 .project-card {
-  background: var(--bg-secondary);
-  border: 1px solid var(--border);
-  border-radius: 15px;
+  min-width: 0;
   overflow: hidden;
-  transition: transform 0.3s ease, border-color 0.3s ease;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: linear-gradient(155deg, #111d30, #0c1422);
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
 .project-card:hover {
-  transform: translateY(-7px);
-  border-color: #a78bfa70;
+  transform: translateY(-6px);
+  border-color: rgba(96, 165, 250, 0.45);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
 }
 
 .project-image {
-  height: 260px;
   position: relative;
-  overflow: hidden;
-  background:
-    radial-gradient(circle at 50% 50%, #8b5cf650, transparent 65%),
-    linear-gradient(135deg, #171326, #09090f);
   display: grid;
   place-items: center;
+  height: 245px;
+  overflow: hidden;
+  background: #111d30;
+}
+
+.project-image::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(to top, rgba(8, 13, 24, 0.23), transparent 45%);
 }
 
 .project-image img {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
-  position: absolute;
-  inset: 0;
-  transition: transform 0.5s ease;
+  transition: transform 0.65s cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 
 .project-card:hover .project-image img {
-  transform: scale(1.05);
+  transform: scale(1.055);
 }
 
-.project-number {
-  position: absolute;
-  top: 18px;
-  left: 18px;
-  z-index: 1;
-  font-family: 'Space Grotesk', sans-serif;
-  color: white;
-  font-size: 14px;
-  background: #08080dbb;
-  padding: 8px 12px;
-  border-radius: 6px;
-}
-
+.project-number,
 .featured-label {
   position: absolute;
-  right: 18px;
-  top: 18px;
-  z-index: 1;
-  color: #c4b5fd;
-  background: #8b5cf630;
-  border: 1px solid #a78bfa55;
-  padding: 8px 12px;
-  border-radius: 6px;
-  font-size: 10px;
+  z-index: 2;
+  top: 15px;
+  padding: 8px 10px;
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 5px;
+  background: rgba(8, 13, 24, 0.78);
+  backdrop-filter: blur(8px);
+  font-size: 9px;
+  font-weight: 700;
   letter-spacing: 1px;
 }
 
+.project-number {
+  left: 15px;
+  color: #e5edf8;
+  font-family: var(--font-heading);
+}
+
+.featured-label {
+  right: 15px;
+  color: #bfdbfe;
+}
+
 .project-info {
-  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 25px;
 }
 
 .project-category {
   color: var(--accent);
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 1px;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
   text-transform: uppercase;
 }
 
 .project-info h3 {
-  font-family: 'Space Grotesk', sans-serif;
-  font-size: 24px;
-  margin-top: 12px;
+  margin-top: 10px;
+  font-family: var(--font-heading);
+  font-size: 25px;
+  font-weight: 600;
+  letter-spacing: -1px;
 }
 
 .project-info > p {
+  margin-top: 11px;
   color: var(--text-secondary);
-  font-size: 13px;
-  line-height: 1.8;
-  margin-top: 12px;
+  font-size: 11px;
+  line-height: 1.85;
 }
 
 .project-technologies {
   display: flex;
   flex-wrap: wrap;
-  gap: 9px;
-  margin-top: 22px;
+  gap: 7px;
+  margin-top: 19px;
 }
 
 .project-technologies span {
-  color: #c4b5fd;
-  border: 1px solid var(--border);
-  padding: 7px 10px;
+  padding: 6px 8px;
+  border: 1px solid rgba(148, 163, 184, 0.14);
   border-radius: 5px;
-  font-size: 11px;
+  background: rgba(255, 255, 255, 0.025);
+  color: #b6c8df;
+  font-size: 9px;
 }
 
 .project-links {
   display: flex;
   align-items: center;
-  gap: 25px;
-  margin-top: 25px;
-  padding-top: 20px;
+  flex-wrap: wrap;
+  gap: 17px;
+  width: 100%;
+  margin-top: 23px;
+  padding-top: 17px;
   border-top: 1px solid var(--border);
 }
 
 .project-links a {
-  font-size: 13px;
-  font-weight: 600;
-  transition: color 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 10px;
+  font-weight: 700;
+  transition: color 0.25s ease;
 }
 
-.project-live-link {
+.project-live-link,
+.project-case-link {
   color: var(--accent);
 }
 
 .project-github-link {
-  color: var(--text-secondary);
+  color: #aab8cb;
 }
 
 .project-links a:hover {
-  color: white;
+  color: #fff;
 }
 
 .project-links span {
-  margin-left: 6px;
+  font-size: 14px;
 }
 
-@media (max-width: 800px) {
-  .projects-grid {
-    grid-template-columns: 1fr;
-  }
+.project-card-dukaflow {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 355px;
 }
 
-@media (max-width: 600px) {
-  .project-image {
-    height: 210px;
-  }
+.project-card-dukaflow .project-image {
+  height: 100%;
+  min-height: 355px;
+}
 
-  .project-info {
-    padding: 22px;
-  }
+.project-card-dukaflow .project-info {
+  justify-content: center;
+  padding: clamp(25px, 4vw, 45px);
+}
+
+.project-card-dukaflow .project-info h3 {
+  font-size: 32px;
+}
+
+.project-card-dukaflow .project-info > p {
+  max-width: 470px;
+  font-size: 12px;
 }
 
 .project-placeholder {
-  width: 100%;
-  height: 100%;
-  min-height: 220px;
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 50% 48%, rgba(37, 99, 235, 0.3), transparent 58%),
+    linear-gradient(140deg, #12233d, #0b1424 70%);
+}
+
+.placeholder-orbit {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  border: 1px solid rgba(96, 165, 250, 0.16);
+  border-radius: 50%;
+}
+
+.placeholder-orbit-one {
+  transform: scale(1.2);
+}
+
+.placeholder-orbit-two {
+  transform: scale(1.65);
+  border-color: rgba(96, 165, 250, 0.09);
+}
+
+.placeholder-content {
+  position: relative;
+  z-index: 1;
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  gap: 12px;
-  color: white;
-  background: linear-gradient(135deg, #101827, #31245a);
+  padding: 20px;
+  text-align: center;
 }
 
-.project-placeholder strong {
-  font: 700 36px 'Space Grotesk', sans-serif;
-}
-
-.project-placeholder span {
-  color: #c4b5fd;
-  font-size: 10px;
+.placeholder-label {
+  color: #91bdf5;
+  font-size: 8px;
+  font-weight: 700;
   letter-spacing: 2px;
 }
 
-.project-case-link {
-  color: #c4b5fd;
+.placeholder-content strong {
+  margin-top: 15px;
+  color: #f5f8ff;
+  font-family: var(--font-heading);
+  font-size: clamp(38px, 5vw, 55px);
+  font-weight: 700;
+  letter-spacing: -3px;
 }
 
-.project-links {
+.placeholder-content strong span {
+  color: #60a5fa;
+}
+
+.placeholder-content small {
+  margin-top: 8px;
+  color: #a8bad2;
+  font-size: 10px;
+}
+
+.placeholder-modules {
+  display: flex;
   flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 23px;
+}
+
+.placeholder-modules span {
+  padding: 7px 9px;
+  border: 1px solid rgba(96, 165, 250, 0.25);
+  border-radius: 5px;
+  background: rgba(8, 13, 24, 0.45);
+  color: #c5ddff;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 850px) {
+  .project-card-dukaflow {
+    grid-template-columns: 1fr;
+  }
+
+  .project-card-dukaflow .project-image {
+    min-height: 280px;
+  }
+
+  .project-card-dukaflow .project-info {
+    padding: 27px;
+  }
+}
+
+@media (max-width: 700px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-card-dukaflow {
+    grid-column: auto;
+  }
+
+  .project-image {
+    height: 220px;
+  }
+
+  .project-card-dukaflow .project-image {
+    min-height: 240px;
+  }
+}
+
+@media (max-width: 450px) {
+  .project-info {
+    padding: 21px;
+  }
+
+  .project-links {
+    gap: 13px;
+  }
+
+  .project-links a {
+    font-size: 9px;
+  }
+
+  .project-card-dukaflow .project-info h3 {
+    font-size: 28px;
+  }
 }
