@@ -1,4 +1,4 @@
-﻿import './DukaFlowCaseStudy.css';
+import './DukaFlowCaseStudy.css';
 
 const modules = [
   {
@@ -184,7 +184,12 @@ function DukaFlowCaseStudy() {
         <div className="case-plan-grid">
           <article><span>FREE</span><strong>KSh 0</strong><p>1 user · 20 products · 30 monthly sales</p></article>
           <article><span>TRIAL</span><strong>14 days</strong><p>3 users · 100 products · 200 monthly sales</p></article>
-          <article><span>STARTER</span><strong>KSh 499/month</strong><p>5 users · 500 products · 1,000 monthly sales</p></article>
+          <article>
+            <span>STARTER</span>
+            <strong>KSh 1,499/month</strong>
+            <p>Or KSh 14,990/year</p>
+            <p>5 users · 500 products · 1,000 monthly sales</p>
+          </article>
         </div>
         <p className="case-note">
           These are the configured application plan values, not a claim of
