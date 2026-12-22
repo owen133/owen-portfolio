@@ -115,7 +115,7 @@ const projects = [
       'Prisma',
       'Vite',
     ],
-    image: null,
+    image: '/images/bookease.webp',
     liveUrl: 'https://bookease-blond.vercel.app/',
     githubUrl: 'https://github.com/owen133/bookease',
     featured: true,
@@ -123,4 +123,3 @@ const projects = [
 ];
 
 export default projects;
-
