@@ -1,4 +1,4 @@
-﻿const projects = [
+const projects = [
   {
     id: 1,
     title: 'Velora Resort',
@@ -87,6 +87,40 @@
     caseStudyUrl: '/projects/dukaflow',
     featured: true,
   },
+  {
+    id: 4,
+    title: 'BookEase',
+    category: 'Appointment Management SaaS',
+    description:
+      'A full-stack appointment management platform built for salons, barbershops and spas to manage bookings, services, staff and customers.',
+    problem:
+      'Small beauty and wellness businesses often rely on manual booking processes, making scheduling and customer management difficult.',
+    solution:
+      'A centralized appointment management system with business workspaces, staff management, customer records and subscription features.',
+    highlights: [
+      'Appointment scheduling and management',
+      'Service and staff management',
+      'Customer management',
+      'Business profiles and settings',
+      'Subscription management',
+      'Role-based access control',
+      'Responsive dashboard',
+    ],
+    technologies: [
+      'React',
+      'JavaScript',
+      'Node.js',
+      'Express',
+      'PostgreSQL',
+      'Prisma',
+      'Vite',
+    ],
+    image: null,
+    liveUrl: 'https://bookease-blond.vercel.app/',
+    githubUrl: 'https://github.com/owen133/bookease',
+    featured: true,
+  },
 ];
 
 export default projects;
+
