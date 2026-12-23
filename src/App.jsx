@@ -10,6 +10,7 @@ import DukaFlowCaseStudy from './pages/DukaFlowCaseStudy';
 import BookEaseCaseStudy from './pages/BookEaseCaseStudy';
 import NOVAStoreCaseStudy from './pages/NOVAStoreCaseStudy';
 
+import VeloraCaseStudy from './pages/VeloraCaseStudy';
 import './App.css';
 
 function App() {
@@ -34,6 +35,12 @@ function App() {
     return <NOVAStoreCaseStudy />;
   }
 
+  const isVeloraCaseStudy =
+    window.location.pathname.replace(/\/+$/, '') === '/projects/velora';
+
+  if (isVeloraCaseStudy) {
+    return <VeloraCaseStudy />;
+  }
   return (
     <>
       <Navbar />

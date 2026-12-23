@@ -19,6 +19,7 @@ const projects = [
     image: '/images/velora-resort.jpg',
     liveUrl: 'https://veloraresort.kesug.com/',
     githubUrl: '',
+    caseStudyUrl: '/projects/velora',
     featured: true,
   },
   {
