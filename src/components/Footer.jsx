@@ -1,4 +1,4 @@
-﻿import './Footer.css';
+import './Footer.css';
 
 function Footer() {
   return (
@@ -18,7 +18,7 @@ function Footer() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            GitHub <span aria-hidden="true">&nearr;</span>
+            GitHub <span aria-hidden="true">↗</span>
           </a>
 
           <a
@@ -26,7 +26,7 @@ function Footer() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            LinkedIn <span aria-hidden="true">&nearr;</span>
+            LinkedIn <span aria-hidden="true">↗</span>
           </a>
         </div>
 
