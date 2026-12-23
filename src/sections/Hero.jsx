@@ -1,4 +1,4 @@
-﻿import './Hero.css';
+import './Hero.css';
 
 function Hero() {
   return (
@@ -28,7 +28,7 @@ function Hero() {
 
         <div className="hero-actions">
           <a href="#contact" className="primary-btn">
-            Start a project <span aria-hidden="true">↗</span>
+            Hire me <span aria-hidden="true">↗</span>
           </a>
 
           <a href="#projects" className="secondary-btn">
@@ -114,7 +114,7 @@ function Hero() {
         </div>
 
         <div className="floating-card floating-card-top">
-          <span className="floating-card-icon">✳</span>
+          <span className="floating-card-icon">?</span>
           <span>
             <strong>Built with purpose</strong>
             <small>Solutions that matter</small>
@@ -132,7 +132,7 @@ function Hero() {
 
       <div className="hero-bottom-note">
         <span>01 / INTRODUCTION</span>
-        <span>SCROLL TO EXPLORE ↓</span>
+        <span>SCROLL TO EXPLORE ?</span>
       </div>
     </section>
   );

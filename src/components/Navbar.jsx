@@ -1,4 +1,4 @@
-﻿import './Navbar.css';
+import './Navbar.css';
 
 function Navbar() {
   return (
@@ -17,7 +17,7 @@ function Navbar() {
         </div>
 
         <a href="#contact" className="nav-cta">
-          Let's talk <span aria-hidden="true">↗</span>
+          Hire me <span aria-hidden="true">↗</span>
         </a>
       </nav>
     </header>
