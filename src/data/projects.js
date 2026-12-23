@@ -51,6 +51,7 @@ const projects = [
     image: '/images/nova-store.jpg',
     liveUrl: 'https://nova-store-sigma-ashen.vercel.app/',
     githubUrl: 'https://github.com/owen133/nova-store',
+    caseStudyUrl: '/projects/nova-store',
     featured: true,
   },
   {

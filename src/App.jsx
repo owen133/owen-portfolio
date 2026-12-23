@@ -8,6 +8,7 @@ import Projects from './sections/Projects';
 import Contact from './sections/Contact';
 import DukaFlowCaseStudy from './pages/DukaFlowCaseStudy';
 import BookEaseCaseStudy from './pages/BookEaseCaseStudy';
+import NOVAStoreCaseStudy from './pages/NOVAStoreCaseStudy';
 
 import './App.css';
 
@@ -24,6 +25,13 @@ function App() {
 
   if (isBookEaseCaseStudy) {
     return <BookEaseCaseStudy />;
+  }
+
+  const isNOVAStoreCaseStudy =
+    window.location.pathname.replace(/\/+$/, '') === '/projects/nova-store';
+
+  if (isNOVAStoreCaseStudy) {
+    return <NOVAStoreCaseStudy />;
   }
 
   return (

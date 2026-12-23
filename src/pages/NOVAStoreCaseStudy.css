@@ -1,0 +1,290 @@
+.nova-case-study {
+  width: min(1120px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 35px 0 80px;
+  color: #f4f4fb;
+}
+
+.nova-case-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid rgba(255,255,255,.1);
+  color: #9292aa;
+  font-size: .78rem;
+  letter-spacing: .1em;
+}
+
+.nova-case-back,
+.nova-case-bottom {
+  color: #c4b5fd;
+  text-decoration: none;
+  letter-spacing: normal;
+}
+
+.nova-case-back:hover,
+.nova-case-bottom:hover {
+  color: #fff;
+}
+
+.nova-case-hero {
+  max-width: 850px;
+  padding: 100px 0 55px;
+}
+
+.nova-case-eyebrow {
+  color: #a78bfa;
+  font-size: .75rem;
+  font-weight: 700;
+  letter-spacing: .15em;
+}
+
+.nova-case-hero h1 {
+  margin: 18px 0 8px;
+  font-size: clamp(4rem, 10vw, 7rem);
+  line-height: 1;
+  letter-spacing: -.075em;
+}
+
+.nova-case-hero h1 span {
+  color: #a78bfa;
+}
+
+.nova-case-tagline {
+  margin: 20px 0;
+  color: #ded9f5;
+  font-size: clamp(1.3rem, 3vw, 2rem);
+  font-weight: 600;
+}
+
+.nova-case-intro,
+.nova-case-section > p,
+.nova-case-cta > p {
+  max-width: 760px;
+  color: #a7a7bd;
+  font-size: 1.05rem;
+  line-height: 1.9;
+}
+
+.nova-case-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 30px;
+}
+
+.nova-case-actions a,
+.nova-case-cta a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 19px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: transform .2s ease, background .2s ease;
+}
+
+.nova-case-actions a:hover,
+.nova-case-cta a:hover {
+  transform: translateY(-2px);
+}
+
+.nova-case-primary,
+.nova-case-cta a {
+  background: #8b5cf6;
+  color: #fff;
+}
+
+.nova-case-secondary {
+  border: 1px solid rgba(255,255,255,.18);
+  color: #e5e1f5;
+}
+
+.nova-case-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 38px;
+}
+
+.nova-case-tech span {
+  padding: 8px 12px;
+  border: 1px solid rgba(167,139,250,.2);
+  border-radius: 6px;
+  background: rgba(139,92,246,.08);
+  color: #c4b5fd;
+  font-size: .8rem;
+}
+
+.nova-case-preview {
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: 16px;
+  background: #111126;
+}
+
+.nova-case-preview img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.nova-case-preview > span {
+  display: block;
+  padding: 13px 18px;
+  color: #9292aa;
+  font-size: .7rem;
+  letter-spacing: .13em;
+}
+
+.nova-case-section {
+  padding: 85px 0 10px;
+}
+
+.nova-case-section h2,
+.nova-case-cta h2 {
+  max-width: 760px;
+  margin: 15px 0 20px;
+  font-size: clamp(2rem, 5vw, 3.3rem);
+  line-height: 1.15;
+  letter-spacing: -.045em;
+}
+
+.nova-case-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 32px;
+}
+
+.nova-case-card {
+  padding: 26px;
+  border: 1px solid rgba(255,255,255,.1);
+  border-radius: 12px;
+  background: rgba(255,255,255,.025);
+}
+
+.nova-case-card > span {
+  color: #a78bfa;
+  font-size: .8rem;
+  font-weight: 700;
+}
+
+.nova-case-card h3 {
+  margin: 13px 0 10px;
+  font-size: 1.15rem;
+}
+
+.nova-case-card p {
+  margin: 0;
+  color: #a7a7bd;
+  line-height: 1.75;
+}
+
+.nova-case-architecture {
+  max-width: 720px;
+  margin-top: 30px;
+}
+
+.nova-architecture-layer {
+  padding: 25px;
+  border: 1px solid rgba(167,139,250,.22);
+  border-radius: 10px;
+  background: rgba(139,92,246,.055);
+}
+
+.nova-architecture-layer span {
+  color: #a78bfa;
+  font-size: .7rem;
+  font-weight: 700;
+  letter-spacing: .13em;
+}
+
+.nova-architecture-layer strong {
+  display: block;
+  margin: 8px 0;
+  font-size: 1.25rem;
+}
+
+.nova-architecture-layer p {
+  margin: 0;
+  color: #a7a7bd;
+  line-height: 1.6;
+}
+
+.nova-architecture-connector {
+  padding: 13px;
+  color: #a78bfa;
+  text-align: center;
+  font-size: .85rem;
+}
+
+.nova-architecture-payment {
+  border-color: rgba(52,211,153,.25);
+  background: rgba(16,185,129,.045);
+}
+
+.nova-architecture-payment span {
+  color: #6ee7b7;
+}
+
+.nova-case-reflection ul {
+  display: grid;
+  gap: 13px;
+  padding-left: 22px;
+  color: #c4c4d4;
+  line-height: 1.7;
+}
+
+.nova-case-reflection li::marker {
+  color: #a78bfa;
+}
+
+.nova-case-cta {
+  margin-top: 90px;
+  padding: 48px;
+  border: 1px solid rgba(167,139,250,.2);
+  border-radius: 16px;
+  background: linear-gradient(135deg, rgba(139,92,246,.12), rgba(59,130,246,.05));
+}
+
+.nova-case-cta h2 {
+  margin-bottom: 12px;
+}
+
+.nova-case-cta a {
+  margin-top: 15px;
+}
+
+.nova-case-bottom {
+  display: inline-block;
+  margin-top: 45px;
+}
+
+@media (max-width: 650px) {
+  .nova-case-study {
+    width: min(100% - 30px, 1120px);
+    padding-top: 22px;
+  }
+
+  .nova-case-hero {
+    padding-top: 70px;
+  }
+
+  .nova-case-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .nova-case-cta {
+    margin-top: 65px;
+    padding: 28px 22px;
+  }
+
+  .nova-case-section {
+    padding-top: 65px;
+  }
+}
