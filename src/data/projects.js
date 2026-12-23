@@ -118,6 +118,7 @@ const projects = [
     image: '/images/bookease.webp',
     liveUrl: 'https://bookease-blond.vercel.app/',
     githubUrl: 'https://github.com/owen133/bookease',
+    caseStudyUrl: '/projects/bookease',
     featured: true,
   },
 ];

@@ -1,4 +1,4 @@
-﻿import Navbar from './components/Navbar';
+import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 
 import Hero from './sections/Hero';
@@ -7,6 +7,7 @@ import Skills from './sections/Skills';
 import Projects from './sections/Projects';
 import Contact from './sections/Contact';
 import DukaFlowCaseStudy from './pages/DukaFlowCaseStudy';
+import BookEaseCaseStudy from './pages/BookEaseCaseStudy';
 
 import './App.css';
 
@@ -16,6 +17,13 @@ function App() {
 
   if (isDukaFlowCaseStudy) {
     return <DukaFlowCaseStudy />;
+  }
+
+  const isBookEaseCaseStudy =
+    window.location.pathname.replace(/\/+$/, '') === '/projects/bookease';
+
+  if (isBookEaseCaseStudy) {
+    return <BookEaseCaseStudy />;
   }
 
   return (
