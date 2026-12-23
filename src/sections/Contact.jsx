@@ -1,4 +1,4 @@
-﻿import { useState } from 'react';
+import { useState } from 'react';
 import './Contact.css';
 
 function Contact() {
@@ -75,6 +75,21 @@ function Contact() {
               <small>EMAIL ME DIRECTLY</small>
               <a href="mailto:owenkiptookoech@gmail.com">
                 owenkiptookoech@gmail.com
+              </a>
+            </div>
+          </div>
+
+          <div className="contact-detail">
+            <span className="contact-detail-icon contact-whatsapp-icon">WA</span>
+            <div>
+              <small>CHAT ON WHATSAPP</small>
+              <a
+                className="contact-whatsapp-link"
+                href="https://wa.me/254768050207?text=Hi%20Owen%2C%20I%27m%20interested%20in%20your%20web%20development%20services."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Message me on WhatsApp ↗
               </a>
             </div>
           </div>
